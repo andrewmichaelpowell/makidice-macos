@@ -10,9 +10,8 @@
 Maki Dice gets you from click to roll with zero clutter. There are no ads, no subscriptions, no slow 3D animations, and no sign-in required. Built natively with SwiftUI for macOS.
 
 <p align="center">
-  <img src="Resources/Screenshot1.png" alt="Maki Dice macOS Polyhedral & Custom Roller" width="420" />
-  &nbsp;&nbsp;
-  <img src="Resources/Screenshot2.png" alt="Maki Dice macOS D10 Dice & Difficulty Mode" width="420" />
+  <img src="Resources/Screenshot1.png" alt="Maki Dice macOS Polyhedral & Custom Roller" width="48%" />
+  <img src="Resources/Screenshot2.png" alt="Maki Dice macOS D10 Dice & Difficulty Mode" width="48%" />
 </p>
 
 ## Features
